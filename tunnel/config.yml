@@ -1,0 +1,7 @@
+tunnel: e7ef457b-ab1f-4686-a74c-f2d0417f49ac
+credentials-file: C:\Project\mis\tunnel\e7ef457b-ab1f-4686-a74c-f2d0417f49ac.json
+
+ingress:
+  - hostname: laravel.meet4u.online
+    service: http://127.0.0.1:8000
+  - service: http_status:404

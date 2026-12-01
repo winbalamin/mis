@@ -1,0 +1,82 @@
+[
+  {
+    "name": "AML for Senior Management and Board of Directors",
+    "price_gbp": 175.0,
+    "slug": "aml-for-senior-management-training"
+  },
+  {
+    "name": "AML in the Digital Assets Industry",
+    "price_gbp": 95.0,
+    "slug": "aml-in-the-digital-assets-industry"
+  },
+  {
+    "name": "AML Core Principles: Refresher Course",
+    "price_gbp": 110.0,
+    "slug": "aml-core-principles-refresher-course"
+  },
+  {
+    "name": "Introduction to Know Your Customer",
+    "price_gbp": 145.0,
+    "slug": "introduction-to-know-your-customer"
+  },
+  {
+    "name": "Introduction to Beneficial Ownership",
+    "price_gbp": 40.0,
+    "slug": "introduction-to-beneficial-ownership"
+  },
+  {
+    "name": "Introduction to AML/CFT Screening",
+    "price_gbp": 40.0,
+    "slug": "introduction-to-aml-cft-screening"
+  },
+  {
+    "name": "Introduction to Anti-Money Laundering",
+    "price_gbp": 185.0,
+    "slug": "introduction-to-anti-money-laundering"
+  },
+  {
+    "name": "Introduction to Customer Risk Rating",
+    "price_gbp": 40.0,
+    "slug": "introduction-to-customer-risk-rating"
+  },
+  {
+    "name": "Source of Wealth and Source of Funds",
+    "price_gbp": 60.0,
+    "slug": "source-of-wealth-and-source-of-funds"
+  },
+  {
+    "name": "Introduction to Virtual Currencies",
+    "price_gbp": 40.0,
+    "slug": "introduction-to-virtual-currencies"
+  },
+  {
+    "name": "Understanding Red Flags",
+    "price_gbp": 40.0,
+    "slug": "understanding-red-flags"
+  },
+  {
+    "name": "AML Compliance Course – Legal Professionals",
+    "price_gbp": 185.0,
+    "slug": "aml-compliance-course-legal-professionals"
+  },
+  {
+    "name": "AML Masterclass",
+    "price_gbp": 250.0,
+    "slug": "aml-masterclass-training-for-senior-management"
+  },
+  {
+    "name": "AML Compliance – Credit and Mortgage Sector",
+    "price_gbp": 185.0,
+    "slug": "aml-compliance-credit-and-mortgage-sector"
+  },
+  {
+    "name": "AML Compliance – Real Estate/Property Sector (UK)",
+    "price_gbp": 185.0,
+    "slug": "aml-compliance-real-estate-property-sector-uk"
+  },
+  {
+    "name": "AML Compliance – Accountancy Sector (UK)",
+    "price_gbp": 185.0,
+    "slug": "aml-compliance-accountancy-sector-uk"
+  }
+]

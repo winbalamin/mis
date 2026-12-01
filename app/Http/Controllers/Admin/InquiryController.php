@@ -1,0 +1,58 @@
+<?php
+
+namespace App\Http\Controllers\Admin;
+
+use App\Http\Controllers\Controller;
+use App\Models\Inquiry;
+use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\Request;
+use Illuminate\Validation\Rule;
+use Illuminate\View\View;
+
+class InquiryController extends Controller
+{
+    public function index(Request $request): View
+    {
+        $status = (string) $request->query('status', '');
+
+        $inquiries = Inquiry::query()
+            ->with('course')
+            ->when(in_array($status, Inquiry::STATUSES, true), fn ($query) => $query->where('status', $status))
+            ->latest()
+            ->paginate(20)
+            ->withQueryString();
+
+        return view('admin.inquiries.index', [
+            'inquiries' => $inquiries,
+            'status' => $status,
+            'counts' => [
+                'all' => Inquiry::query()->count(),
+                'new' => Inquiry::query()->where('status', 'new')->count(),
+                'reviewed' => Inquiry::query()->where('status', 'reviewed')->count(),
+                'closed' => Inquiry::query()->where('status', 'closed')->count(),
+            ],
+        ]);
+    }
+
+    public function show(Inquiry $inquiry): View
+    {
+        $inquiry->load('course');
+
+        return view('admin.inquiries.show', [
+            'inquiry' => $inquiry,
+        ]);
+    }
+
+    public function update(Request $request, Inquiry $inquiry): RedirectResponse
+    {
+        $validated = $request->validate([
+            'status' => ['required', Rule::in(Inquiry::STATUSES)],
+        ]);
+
+        $inquiry->update($validated);
+
+        return redirect()
+            ->route('admin.inquiries.show', $inquiry)
+            ->with('status', 'Enquiry status updated.');
+    }
+}

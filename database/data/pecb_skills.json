@@ -1,0 +1,2063 @@
+[
+  {
+    "id": 115,
+    "title": "Advanced Business Impact Analysis (BIA) Techniques and Integration",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 192,
+    "title": "AI Governance and Risk Management based on ISO/IEC 42001",
+    "topic": "Artificial Intelligence",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 98,
+    "title": "AI Prompt Engineering",
+    "topic": "Artificial Intelligence",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 4,
+    "title": "Anti-bribery Management",
+    "topic": "Anti-bribery Management",
+    "lessons": 17,
+    "hours": 4.3,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 188,
+    "title": "Auditing Control A 5.10 Acceptable Use of Information and Other Associated Assets",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 196,
+    "title": "Auditing Control A 5.18 Access Rights",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 85,
+    "title": "Auditing Control A 5.1 Policies for Information Security",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 100,
+    "title": "Auditing Control A 5.24 Information Security Incident Management Planning and Preparation",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 107,
+    "title": "Auditing Control A 5.2 Information Security Roles and Responsibilities",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 164,
+    "title": "Auditing Control A 5.31 Legal, Statutory, Regulatory, and Contractual Requirements",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 175,
+    "title": "Auditing Control A 5.3 Segregation of Duties",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 180,
+    "title": "Auditing Control A 5.5 Contact with Authorities",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 77,
+    "title": "Blockchain Leadership and Global Perspectives",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 323,
+    "title": "Business Process Optimization and AI Integration",
+    "topic": "Artificial Intelligence",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 182,
+    "title": "CDPO: GDPR Foundations and Compliance Management",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 36,
+    "title": "Crisis Management Strategies for Unforeseen Challenges",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 265,
+    "title": "Cryptography Essentials",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 71,
+    "title": "Cyberrésilience avancée avec ISO/IEC 27032",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 160,
+    "title": "Documented Operating Procedures in an ISMS",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 286,
+    "title": "Ethical Hacking and Penetration Testing",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 269,
+    "title": "Fundamentals of Data Protection",
+    "topic": "Data Privacy and Protection",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 1,
+    "title": "GDPR Compliance: A Practical Approach to Data Protection",
+    "topic": "Data Privacy and Protection",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 140,
+    "title": "Gestion des incidents de sécurité de l'information basée sur ISO/IEC 27035",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 311,
+    "title": "Gestion des incidents et des risques dans le cyberespace",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 4.3,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 165,
+    "title": "Gestion des risques liés à la sécurité de l'information selon ISO/IEC 27005",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 152,
+    "title": "Implementation of Control A 5.12 Classification of Information",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 143,
+    "title": "Implementation of Control A 5.17 Authentication Information",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 81,
+    "title": "Implementation of Control A 5.18 Access Rights",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 169,
+    "title": "Implementation of Control A 5.1 Policies for Information Security",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 162,
+    "title": "Implementation of Control A 5.22 Monitoring, Review, and Change Management of Supplier Services",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 89,
+    "title": "Implementation of Control A 5.23 Information Security for Use of Cloud Services",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 136,
+    "title": "Implementation of Control A 5.27 Learning from Information Security Incidents",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 96,
+    "title": "Implementation of Control A 5.30 ICT Readiness for Business Continuity",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.8,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 129,
+    "title": "Implementation of Control A 5.5 Contact with Authorities",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 127,
+    "title": "Implementation of Control A 5.7 Threat Intelligence",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 67,
+    "title": "Implementation of Control A 5.8 Information Security in Project Management",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 161,
+    "title": "Implementation of Control A 5.9 Inventory of Information and Other Associated Assets",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 119,
+    "title": "Implementation of Control A 6.2 Terms and Conditions of Employment",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 232,
+    "title": "Implementation of Control A 6.8 Information security event reporting",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 280,
+    "title": "Implementation of Control A 7.11 Supporting Utilities A 7.12 Cabling Security",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 272,
+    "title": "Implementation of Control A 8.1 User Endpoint Devices",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 94,
+    "title": "Implementation of Control A 8.27 Secure System Architecture and Engineering Principles",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.7,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 275,
+    "title": "Implementation of Control A 8.28 Secure Coding",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 294,
+    "title": "Implementation of Control A 8.34: Protection of Information Systems during Audit Testing",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 283,
+    "title": "Implementation of Control A 8.5 Secure Authentication",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 97,
+    "title": "Implementation of Control A 8.6 Capacity Management",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 128,
+    "title": "Implementation of Controls A 5.13 & A 5.14 Labelling and Transfer of Information",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 113,
+    "title": "Implementation of Controls A 7.1 & A 7.2 Physical Security Perimeters and Physical Entry",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 95,
+    "title": "Implementation of Controls A 7.4 & 7.5 Physical Security Monitoring and Protection in Cybersecurity",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 235,
+    "title": "Implementation of Controls A 8.10 & A 8.14: Deletion and Redundancy of Facilities",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 114,
+    "title": "Implementation of Controls A 8.12 & A 8.13 DLP and Information Backup",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 183,
+    "title": "Information Security Risk Management (ISO/IEC 27005)",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 290,
+    "title": "Integrating ISO 37301 with Other Management Systems",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 200,
+    "title": "Introduction to Artificial Intelligence",
+    "topic": "Artificial Intelligence",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 332,
+    "title": "Introduction to Cloud Security",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 3.7,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 184,
+    "title": "ISO/IEC 27001 Implementation and Management",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 304,
+    "title": "ISO/IEC 27001 in Central Government Institutions of EU Member Countries",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 39,
+    "title": "IT Service Management in the MENA Region",
+    "topic": "IT Service Management",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 5,
+    "title": "Management Systems Auditing",
+    "topic": "Management Systems Auditing",
+    "lessons": 17,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 74,
+    "title": "Mise en œuvre : Gestion de la sécurité de l'information III",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 37,
+    "title": "Navigating Disruptions: Strategies for Disaster Recovery",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 331,
+    "title": "Networking and ICT Infrastructure for Government Institutions",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 300,
+    "title": "Network Security based on ISO/IEC 27033-2: Guidelines for Implementation",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 155,
+    "title": "Programme de leadership pour le RSSI – CISO",
+    "topic": "IT Service Management",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 315,
+    "title": "Risk Analysis in ISO/IEC 27005",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 38,
+    "title": "Risk Management: A Guide to Strategic Safeguarding",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 3,
+    "title": "Techniques for Cybersecurity",
+    "topic": "Cybersecurity",
+    "lessons": 21,
+    "hours": 5.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 92,
+    "title": "Un guide pratique de la documentation dans un SMSI",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.3,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 201,
+    "title": "AI and Machine Learning in Cybersecurity",
+    "topic": "Artificial Intelligence",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 193,
+    "title": "AI Ethics and Compliance Frameworks based on ISO/IEC 42001",
+    "topic": "Artificial Intelligence",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 189,
+    "title": "Auditing Control A 5.12 Classification of Information",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 86,
+    "title": "Auditing Control A 5.27 Learning from Information Security Incidents",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 99,
+    "title": "Auditing Control A 5.36 Compliance with Policies, Rules, and Standards for Information Security",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 197,
+    "title": "Auditing Control A 6.1 Screening",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 7,
+    "title": "Business Continuity Management based on ISO 22301",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 18,
+    "hours": 4.5,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 78,
+    "title": "Business Strategy and Digital Transformation",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 291,
+    "title": "Compliance Risk Management using ISO 37301 & ISO 31000",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 312,
+    "title": "Cyber résilience et plan de continuité des activités (PCA)",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 287,
+    "title": "Cybersecurity Fundamentals",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 266,
+    "title": "Cybersecurity in Cloud Environments",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 270,
+    "title": "Employee Monitoring and Privacy",
+    "topic": "Data Privacy and Protection",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 2,
+    "title": "GDPR Role in Personal Data Protection in the Digital Age",
+    "topic": "Data Privacy and Protection",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 93,
+    "title": "Gestion des opérations externalisées dans un SMSI",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 72,
+    "title": "Gouvernance de cybersécurité : Stratégies exécutives pour la protection des actifs numériques",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 333,
+    "title": "Identity and Access Management (IAM) in the Cloud",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 68,
+    "title": "Implementation of Control A 5.10 Acceptable Use of Information and Other Associated Assets",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.8,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 156,
+    "title": "Implementation of Control A 5.15 Access Control",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 170,
+    "title": "Implementation of Control A 5.16 Identity Management",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 157,
+    "title": "Implementation of Control A 5.20 Addressing Information Security within Supplier Agreements",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 276,
+    "title": "Implementation of Control A 5.21 Managing Information Security in the ICT Supply Chain",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 171,
+    "title": "Implementation of Control A 5.2 Information Security Roles and Responsibilities",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 137,
+    "title": "Implementation of Control A 5.37 Documented Operating Procedures",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 126,
+    "title": "Implementation of Control A 5.6 Contact with Special Interest Groups",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 82,
+    "title": "Implementation of Control A 6.1 Screening",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.8,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 233,
+    "title": "Implementation of Control A 7.10 Storage Media",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 236,
+    "title": "Implementation of Control A 7.9 Security of Assets Off-Premises",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 273,
+    "title": "Implementation of Control A 8.15 – Logging",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 90,
+    "title": "Implementation of Control A 8.22 Segregation of Networks",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 150,
+    "title": "Implementation of Control A 8.4 Access to Source Code",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 284,
+    "title": "Implementation of Control A 8.7 Introduction to Malware",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 281,
+    "title": "Implementation of Control A 8.9 Configuration Management",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 305,
+    "title": "Implementing an ISMS in Small and Medium-sized SaaS Enterprises",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 324,
+    "title": "Implementing Controls for Responsible AI",
+    "topic": "Artificial Intelligence",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 121,
+    "title": "Information Security Awareness, Education, and Training",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 185,
+    "title": "Information Security Risk Management based on ISO/IEC 27005",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 316,
+    "title": "Information Security Risk Treatment Plan in ISO/IEC 27005",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 295,
+    "title": "ISO/IEC 42001 Annex A, A.1 to A.6: Policies, Accountability, Resources, and Lifecycle Controls",
+    "topic": "Artificial Intelligence",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 116,
+    "title": "Leveraging ISO 22301 for Supply Chain Continuity and Resilience",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 141,
+    "title": "Management de la continuité des activités basé sur ISO 22301",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 75,
+    "title": "Mise en œuvre : Gestion de la sécurité de l'information IV",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 301,
+    "title": "Network Security based on ISO/IEC 27033-3: Scenarios and Techniques",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 166,
+    "title": "Protection de la vie privée en extension d'ISO/IEC 27701",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 9,
+    "title": "Techniques de cybersécurité",
+    "topic": "Cybersecurity",
+    "lessons": 23,
+    "hours": 5.7,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 202,
+    "title": "AI Risk Assessment and Mitigation",
+    "topic": "Artificial Intelligence",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 194,
+    "title": "Auditing and Continual Improvement in AI",
+    "topic": "Artificial Intelligence",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 172,
+    "title": "Auditing Control A 5.11 Return of Assets",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 190,
+    "title": "Auditing Control A 5.16 Identity Management",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 174,
+    "title": "Auditing Control A 5.20 Addressing Information Security within Supplier Agreements",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 87,
+    "title": "Auditing Control A 5.35 Independent Review of Information Security",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 106,
+    "title": "Auditing Control A 5.8 Information Security in Project Management",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 101,
+    "title": "Auditing Control A 6.3 Information Security Awareness, Education, and Training",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 198,
+    "title": "Auditing Control A 7.6 Working in Secure Areas",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 35,
+    "title": "Business Continuity Management: Sustaining Operations",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 122,
+    "title": "Contrôle d'accès dans un SMSI basé sur ISO/IEC 27001",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 267,
+    "title": "Cybersecurity Auditing and Compliance",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 29,
+    "title": "Cybersecurity Maturity Model Certification (CMMC) Basics",
+    "topic": "CMMC Compliance",
+    "lessons": 16,
+    "hours": 3.8,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 313,
+    "title": "DORA et résilience opérationnelle numérique",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4.3,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 325,
+    "title": "DORA for Non-EU Entities",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 271,
+    "title": "Ethics and Responsibility in AI",
+    "topic": "Artificial Intelligence",
+    "lessons": 16,
+    "hours": 3.5,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 186,
+    "title": "Fundamentals of Governance, Risk, and Compliance (GRC)",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 142,
+    "title": "Gestion de la cybersécurité basée sur ISO/IEC 27032",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 4.3,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 167,
+    "title": "Gouvernance des systèmes d'information selon ISO/IEC 38500",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 69,
+    "title": "Implementation of Control A 5.24 Information Security in Incident Management Planning & Preparation",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 282,
+    "title": "Implementation of Control A 5.25 & 5.26 Managing Information Security Events and Incidents",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 277,
+    "title": "Implementation of Control A 5.29 Information Security During Disruption",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 130,
+    "title": "Implementation of Control A 5.31 Legal, Statutory, Regulatory, and Contractual Requirements",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 237,
+    "title": "Implementation of Control A 5.33 Protection of Records",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 151,
+    "title": "Implementation of Control A 5.34 Privacy & Protection of Personal Identifiable Information (PII)",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 153,
+    "title": "Implementation of Control A 5.35 Independent Review of Information Security",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 124,
+    "title": "Implementation of Control A 6.4 Disciplinary Process",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 83,
+    "title": "Implementation of Control A 6.7 Remote Working",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 234,
+    "title": "Implementation of Control A 7.14 Secure Disposal or Re-use of Equipment",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 274,
+    "title": "Implementation of Control A 8.16 Monitoring Activities and A 8.17 Clock Synchronization",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 117,
+    "title": "Implementation of Control A 8.20 Networks Security",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 91,
+    "title": "Implementation of Control A 8.32 Change Management",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 158,
+    "title": "Implementation of Control A 8.3 Information Access Restriction",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 285,
+    "title": "Implementation of Control A 8.8 Management of Technical Vulnerabilities",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 6,
+    "title": "Information Security Management based on ISO/IEC 27001",
+    "topic": "Information Security",
+    "lessons": 18,
+    "hours": 4.4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 302,
+    "title": "ISMS Leadership and Governance for Government Institutions",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 73,
+    "title": "ISO/IEC 27007 — Audit des systèmes de gestion de la sécurité de l'information",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 296,
+    "title": "ISO/IEC 42001 Annex A, A.7 to A.10: Data, Information, Use, and Third-Party Controls",
+    "topic": "Artificial Intelligence",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 76,
+    "title": "Mise en œuvre : Gestion de la sécurité de l'information V",
+    "topic": "Information Security",
+    "lessons": 18,
+    "hours": 4.4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 306,
+    "title": "NIS 2 Directive Compliance Requirements for Critical Entities",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 288,
+    "title": "PCI DSS Compliance for Payment Security",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 292,
+    "title": "Privacy Risk Assessment and Control Implementation",
+    "topic": "Data Privacy and Protection",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 317,
+    "title": "Risk Acceptance, Communication, and Consultation in ISO/IEC 27005",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 79,
+    "title": "Technical Leadership and IT Strategy",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 111,
+    "title": "Techniques et intégrations avancées de bilans d'impact sur les activités",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 203,
+    "title": "AI Lifecycle Management and ISO/IEC 42001",
+    "topic": "Artificial Intelligence",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 191,
+    "title": "Auditing Control A 5.22 Monitoring, Review, and Change Management Of Supplier Services",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 139,
+    "title": "Auditing Control A 5.28 Collection of Evidence",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 173,
+    "title": "Auditing Control A 5.4 Management Responsibilities",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 159,
+    "title": "Auditing Control A 5.6 Contact with Special Interest Groups",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 105,
+    "title": "Auditing Control A 5.9 Inventory of Information and Other Associated Assets",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 88,
+    "title": "Auditing Control A 6.4 Disciplinary Process",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 181,
+    "title": "Auditing Control A 6.7 Remote Work",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 187,
+    "title": "Building a Privacy Program",
+    "topic": "Data Privacy and Protection",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 80,
+    "title": "Business Consulting and Industry Insights",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 30,
+    "title": "CMMC: A Practical Guide to Compliance Across All Levels",
+    "topic": "CMMC Compliance",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 289,
+    "title": "Cybersecurity for Digital Payments",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 268,
+    "title": "Cybersecurity Frameworks and Standards",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 133,
+    "title": "Emploi, formation, et gestion des ressources humaines dans un SMSI",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 112,
+    "title": "Exploiter ISO 22301 pour la continuité et la résilience de la chaîne d'approvisionnement",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 307,
+    "title": "Extending Into ISO/IEC 27005 from ISO/IEC 27001 in SaaS SMEs",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 168,
+    "title": "Gestion de projet selon ISO 21500",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 3.5,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 144,
+    "title": "Gestion des risques liés à la sécurité de l'information basée sur l'Annexe A de ISO/IEC 27005",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 293,
+    "title": "GRC Analytics and Reporting for Strategic Decision-Making",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 131,
+    "title": "Implementation of Control A 5.36 Compliance with Policies, Rules, and Standards for InfoSec",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 125,
+    "title": "Implementation of Control A 6.5 Responsibilities after Termination or Change of Employment",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 84,
+    "title": "Implementation of Control A 7.6 Working in Secure Areas",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 70,
+    "title": "Implementation of Control A 7.7 Clear Desk and Clear Screen",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 238,
+    "title": "Implementation of Control A 8.11 Data Masking",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 118,
+    "title": "Implementation of Control A 8.18 Use of Privileged Utility Programs",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 154,
+    "title": "Implementation of Control A 8.2 Privileged Access Rights",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 278,
+    "title": "Implementation of Control A 8.31 Separation of Development, Test and Protection Environments",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 132,
+    "title": "Implementation of Controls A 7.3 & A 7.8 Securing Offices and Equipment Siting and Protection",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 318,
+    "title": "Information Security Monitoring, Review, and Continual Improvement in ISO/IEC 27005",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 303,
+    "title": "Internal Audit Program Management for Integrated Security Systems",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 279,
+    "title": "Introduction to Privacy and AI",
+    "topic": "Artificial Intelligence",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 199,
+    "title": "ISO/IEC 27001 and Privileged Access Rights",
+    "topic": "Auditing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 297,
+    "title": "ISO/IEC 42001 Annex B, Controls 1 and 2: AI Policy, Alignment, and Review",
+    "topic": "Artificial Intelligence",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 123,
+    "title": "Les essentiels EBIOS",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 326,
+    "title": "Managing Physical and Side Assets in ISO/IEC 27001​",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 104,
+    "title": "Mise en œuvre de la norme ISO/IEC 27001 dans les institutions financières",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 195,
+    "title": "Operational Risk Management in GRC",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 8,
+    "title": "Règlement général sur la protection des données (RGPD)",
+    "topic": "Data Privacy and Protection",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 314,
+    "title": "Stratégies et politiques de cybersécurité",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 31,
+    "title": "Getting Started with NIST",
+    "topic": "NIST Cybersecurity Framework",
+    "lessons": 17,
+    "hours": 4.3,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 308,
+    "title": "Implementation of Control A 5.19 Information Security in Supplier Relationships",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 120,
+    "title": "Implementation of Control A 8.29 Security Testing in Development and Acceptance",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 103,
+    "title": "Implementation of Controls A 8.25 and A 8.26 SDLC and Application Security",
+    "topic": "Implementing ISO/IEC 27001 Annex A Controls",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 11,
+    "title": "Implementing Information Security Management Systems I",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 319,
+    "title": "ISO/IEC 27005 Context Establishment and Identification",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 298,
+    "title": "ISO/IEC 42001 Annex B, Control 3: Internal Organization",
+    "topic": "Artificial Intelligence",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 327,
+    "title": "Managing Outsourced Software and IT Services Under ISO/IEC 27001",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 108,
+    "title": "Sécurité de l'information et guerre économique",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 320,
+    "title": "Annex A — Risk Criteria Calibration and Evaluation Models in ISO/IEC 27005",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 309,
+    "title": "Implementation of Control A 8.23 Web Filtering",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 299,
+    "title": "Implementation of Control A 8.30 Outsourced Development",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 12,
+    "title": "Implementing Information Security Management Systems II",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 110,
+    "title": "ISO/IEC 27001, EBIOS, et RGPD dans une organisation basée en France",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 328,
+    "title": "Managing Business Support Outsourcing in ISO/IEC 27001 Environments",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 32,
+    "title": "Navigating NIST SP 800-171 Compliance: A Practical Approach",
+    "topic": "NIST Cybersecurity Framework",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 321,
+    "title": "Annex A — Threat, Vulnerability, and Risk Source Mapping in ISO/IEC 27005",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 329,
+    "title": "Designing Cloud-Native Architecture",
+    "topic": "Cybersecurity",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 310,
+    "title": "Implementation of Control A 8.33 Test Information",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 13,
+    "title": "Implementing Information Security Management Systems III",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 14,
+    "title": "Auditing Information Security Management Systems I",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 330,
+    "title": "Implementing SOC 2 in SaaS Environments",
+    "topic": "Governance, Risk, and Compliance",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 322,
+    "title": "ISO/IEC 27005 for SaaS and Cloud-Native Companies",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 16,
+    "title": "Auditing Information Security Management Systems II",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 17,
+    "title": "Auditing Information Security Management Systems III",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 22,
+    "title": "Mise en œuvre : Gestion de la sécurité de l'information I",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.1,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 23,
+    "title": "Mise en œuvre : Gestion de la sécurité de l'information II",
+    "topic": "Information Security",
+    "lessons": 28,
+    "hours": 7.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 24,
+    "title": "Audit : Gestion de la sécurité de l’information I",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 3.9,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 25,
+    "title": "Audit : Gestion de la sécurité de l’information II",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 26,
+    "title": "Audit : Gestion de la sécurité de l’information III",
+    "topic": "Information Security",
+    "lessons": 16,
+    "hours": 4.2,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 27,
+    "title": "Audit : Gestion de la sécurité de l’information IV",
+    "topic": "Information Security",
+    "lessons": 28,
+    "hours": 7.3,
+    "price": 95,
+    "currency": "USD"
+  },
+  {
+    "id": 28,
+    "title": "Privacy Information Management based on ISO/IEC 27701",
+    "topic": "Data Privacy and Protection",
+    "lessons": 19,
+    "hours": 4.8,
+    "price": 95,
+    "currency": "USD"
+  }
+]

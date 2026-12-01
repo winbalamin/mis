@@ -1,0 +1,30 @@
+MIS PROFESSIONAL DEVELOPMENT INSTITUTE — BRAND ASSET GUIDE
+
+Primary logo
+- MIS_Official_Logo_Transparent.png
+- Use on white, light grey or pale neutral backgrounds.
+- Keep clear space around the logo; do not stretch, recolour, rotate or add effects.
+
+Brand mark
+- MIS_Brand_Mark_Transparent.png
+- Use for profile images, social avatars, favicon adaptations and small-format applications.
+
+Brand colours (website palette)
+- Deep MIS Green: #064B3B
+- Supporting Green: #08704F
+- Gold: #F4B51B
+- White: #FFFFFF
+- Light neutral: #F3F7F2
+
+Typography
+- Use a clean sans-serif typeface. For Myanmar-language material, use a Myanmar-compatible font such as Noto Sans Myanmar.
+
+PECB brand usage
+- Use PECB name and logo only in accordance with the current PECB partner agreement and brand guidelines.
+- Do not claim a particular authorised status or certification outcome unless the relevant approval and programme conditions are confirmed.
+
+Website
+- MIS_PECB_Myanmar_Landing_Page_Final.html
+- Keep MIS_Favicon.png in the same folder as the HTML file.
+- Before publishing, test the Google Forms responder link and Viber QR code on both desktop and mobile.
+- Configure a real MIS contact email and any social links before launch.
