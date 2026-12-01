@@ -45,7 +45,7 @@ TXT,
                 'body' => <<<'TXT'
 A full ISO lead auditor course is the right choice when someone must plan and lead an audit. Many people do not need that first. They need a precise skill: how to write an acceptable-use rule, how to audit one Annex A control, or how to look at AI risk without pretending the whole management system is already in place.
 
-PECB Skills courses are built for that narrower job. They are short, arranged as lessons, and taught through the PECB Skills pathway. MIS lists the current catalogue and enrols learners in Myanmar. The figure shown beside a course is the published list price. MIS confirms the fee, language, and access before you pay.
+PECB Skills courses are built for that narrower job. They are short, arranged as lessons, and taught through the PECB Skills pathway. MIS lists the current catalogue and enrols learners in Myanmar. MIS confirms the fee, language, and access before you pay.
 
 Finishing a Skills course is not the same thing as holding a PECB lead auditor credential. The course page says what you receive. If you later want the longer auditor or implementer route, the Skills course is still useful preparation.
 
@@ -54,7 +54,7 @@ TXT,
                 'body_my' => <<<'TXT'
 ISO ဦးဆောင်စာရင်းစစ်သင်တန်းသည် စာရင်းစစ်ကို စီစဉ်ဦးဆောင်ရမည့်သူအတွက် မှန်ကန်သည်။ လူအများစုက အဲဒါကို အရင်မလိုပါ။ သူတို့လိုသည်မှာ တိကျသော ကျွမ်းကျင်မှုဖြစ်သည်။ လက်ခံသုံးစွဲမှုစည်းကမ်း ရေးပုံ၊ နောက်ဆက်တွဲ A ထိန်းချုပ်မှုတစ်ခုကို စစ်ဆေးပုံ၊ သို့မဟုတ် စီမံခန့်ခွဲမှုစနစ်တစ်ခုလုံး ရှိပြီးသားဟု မယူဆဘဲ ဉာဏ်ရည်တုအန္တရာယ်ကို ကြည့်ပုံ။
 
-PECB Skills သင်တန်းများသည် ထိုကျဉ်းသော အလုပ်အတွက် ဖြစ်သည်။ တိုသည်၊ သင်ခန်းစာများအဖြစ် စီထားသည်၊ PECB Skills လမ်းကြောင်းမှ သင်ကြားသည်။ MIS က လက်ရှိစာရင်းကို ဖော်ပြပြီး မြန်မာနိုင်ငံတွင် စာရင်းသွင်းပေးသည်။ သင်တန်းဘေးတွင် ဖော်ပြသော ကိန်းဂဏန်းသည် ထုတ်ပြန်ထားသော စာရင်းဈေး ဖြစ်သည်။ ကြေး၊ ဘာသာစကားနှင့် ဝင်ရောက်ခွင့်ကို ငွေမပေးမီ MIS က အတည်ပြုသည်။
+PECB Skills သင်တန်းများသည် ထိုကျဉ်းသော အလုပ်အတွက် ဖြစ်သည်။ တိုသည်၊ သင်ခန်းစာများအဖြစ် စီထားသည်၊ PECB Skills လမ်းကြောင်းမှ သင်ကြားသည်။ MIS က လက်ရှိစာရင်းကို ဖော်ပြပြီး မြန်မာနိုင်ငံတွင် စာရင်းသွင်းပေးသည်။ ကြေး၊ ဘာသာစကားနှင့် ဝင်ရောက်ခွင့်ကို ငွေမပေးမီ MIS က အတည်ပြုသည်။
 
 Skills သင်တန်းပြီးခြင်းသည် PECB ဦးဆောင်စာရင်းစစ် အရည်အချင်းနှင့် မတူပါ။ ဘာရမလဲကို သင်တန်းစာမျက်နှာတွင် ဖော်ပြထားသည်။ နောက်မှ စာရင်းစစ် သို့မဟုတ် အကောင်အထည်ဖော်သူ လမ်းကြောင်းကို လိုချင်လျှင် Skills သင်တန်းသည် ပြင်ဆင်မှုအဖြစ် အသုံးဝင်သေးသည်။
 

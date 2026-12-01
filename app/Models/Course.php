@@ -39,7 +39,7 @@ class Course extends Model
 
     public function priceLabel(): ?string
     {
-        if ($this->price_amount === null) {
+        if ($this->provider === 'pecb_skills' || $this->price_amount === null) {
             return null;
         }
 

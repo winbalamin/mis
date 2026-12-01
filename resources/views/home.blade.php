@@ -96,7 +96,6 @@
             <div class="card-grid">
                 @foreach ($skillCourses as $course)
                     <a class="card" href="{{ route('courses.show', $course->slug) }}">
-                        <span class="tag">{{ $course->priceLabel() }}</span>
                         <h3>{{ $course->tr('name') }}</h3>
                         <p>{{ $course->tr('summary') }}</p>
                         <span class="more">{{ __('site.home.view_course') }}</span>
