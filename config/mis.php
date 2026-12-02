@@ -15,7 +15,7 @@ return [
     'registration_no' => '137672030',
     'certificate' => 'documents/mis-company-certificate.pdf',
     'certificate_image' => 'documents/mis-company-certificate.png',
-    'website' => 'www.mis.com.mm',
+    'website' => 'mis.com.mm',
     'google_form' => 'https://docs.google.com/forms/d/1gDMCCXj16T5Xlhpp0BRzmQubDxeRGc38QuvWNqR1w84/viewform',
     'enquiry_programs' => [
         'ISO 9001',
