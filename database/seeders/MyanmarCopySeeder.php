@@ -60,7 +60,7 @@ class MyanmarCopySeeder extends Seeder
             'AI Risk Management' => ['ဉာဏ်ရည်တု အန္တရာယ်စီမံခန့်ခွဲမှု', 'ဉာဏ်ရည်တုကို သုံးရာတွင် ပါလာသော အန္တရာယ်ကို ရှာဖွေပြီး ကုသခြင်း။'],
             'Certified AI Manager (CAIM)' => ['Certified AI Manager (CAIM)', 'အဖွဲ့အစည်းထဲက ဉာဏ်ရည်တုကို စီမံသူများအတွက် ပရော်ဖက်ရှင်နယ်သင်တန်း။'],
             'Certified Digital Transformation Officer (CDTO)' => ['Certified Digital Transformation Officer (CDTO)', 'ဒစ်ဂျစ်တယ်အသွင်ကူးပြောင်းမှုကို ဦးဆောင်သူများအတွက် ပရော်ဖက်ရှင်နယ်သင်တန်း။'],
-            'ISO 31000 Risk Management' => ['ISO 31000 အန္တရာယ်စီမံခန့်ခွဲမှု', 'ဆုံးဖြတ်ချက်ကို ပိုကောင်းအောင် အန္တရာယ်မူများ၊ မူဘောင်၊ အကဲဖြတ်မှုနှင့် ကုသမှုကို နားလည်ခြင်း။'],
+            'ISO 31000 Risk Management' => ['ISO 31000 အန္တရာယ်စီမံခန့်ခွဲမှု', 'ပိုမိုကောင်းမွန်သော ဆုံးဖြတ်ချက်များ ချမှတ်နိုင်ရန် Risk Management ၏ အခြေခံမူများ၊ မူဘောင်၊ အကဲဖြတ်မှုနှင့် အန္တရာယ်ကို တုံ့ပြန်ကိုင်တွယ်ခြင်း (Risk Treatment) တို့ကို နားလည်စေခြင်း။'],
             'ISO/IEC 38500 IT Governance' => ['ISO/IEC 38500 အိုင်တီ အုပ်ချုပ်မှု', 'အဖွဲ့အစည်းက အိုင်တီကို ဘယ်လို အကဲဖြတ်၊ ညွှန်ကြား၊ စောင့်ကြည့်သည်ကို အုပ်ချုပ်ခြင်း။'],
             'ISO 37000 Corporate Governance' => ['ISO 37000 ကော်ပိုရိတ်အုပ်ချုပ်မှု', 'အဖွဲ့အစည်းကို ဦးဆောင်သော အုပ်ချုပ်မှုအလေ့အကျင့်များကို ခိုင်မာစေခြင်း။'],
             'ISO 37001 Anti-Bribery Management System' => ['ISO 37001 လာဘ်ပေးလာဘ်ယူမှု တားဆီးရေး စီမံခန့်ခွဲမှုစနစ်', 'လာဘ်ပေးလာဘ်ယူမှု တားဆီးရေး ထိန်းချုပ်မှု၊ စစ်ဆေးမှုနှင့် ကျင့်ဝတ်ဆိုင်ရာ လုပ်ငန်းအလေ့အကျင့်။'],
@@ -107,7 +107,7 @@ class MyanmarCopySeeder extends Seeder
             'highlight_my' => 'ဦးဆောင်စာရင်းစစ်သင်တန်းကို တစ်ရက်လျှင် အမေရိကန်ဒေါ်လာ ၁၅၀ မှ စတင်ပြီး စံသင်တန်းကြေးတွင် ၁၀ ရာခိုင်နှုန်း လျှော့ဈေး ပါဝင်သည်။',
         ]);
         Pathway::query()->where('name', 'Document Implementer Course')->update([
-            'name_my' => 'စာရွက်စာတမ်း အကောင်အထည်ဖော်သူ သင်တန်း',
+            'name_my' => 'စီမံခန့်ခွဲမှုစနစ် အကောင်အထည်ဖော်သူ (Implementer) သင်တန်း',
             'summary_my' => 'စီမံခန့်ခွဲမှုစနစ် တပ်ဆင်ရာတွင် သုံးသော ISO စာရွက်စာတမ်း၊ အကောင်အထည်ဖော်နည်းနှင့် အကြံပေးနည်းလမ်းများ။',
         ]);
     }
@@ -131,18 +131,27 @@ class MyanmarCopySeeder extends Seeder
     private function faqs(): void
     {
         $rows = [
-            'Are the courses fully online?' => ['သင်တန်းများ အွန်လိုင်းသီးသန့်လား။', 'ပို့ချပုံသည် သင်တန်းအပေါ် မူတည်သည်။ ကိုယ်တိုင်အချိန်ဇယား၊ သင်တန်းဆရာနှင့် တိုက်ရိုက်အွန်လိုင်း၊ စာသင်ခန်း သို့မဟုတ် ရောနှောပုံ ဖြစ်နိုင်သည်။ လက်ရှိအပတ်ကို မေးပါ။'],
-            'Can I study while working full-time?' => ['အချိန်ပြည့် အလုပ်လုပ်ရင်း သင်လို့ရလား။', 'လမ်းကြောင်းအများစုကို အလုပ်လုပ်နေသော ပညာရှင်များအတွက် ရေးထားသည်။ သင်ချိန်၊ ဝင်ရောက်ခွင့်ကာလနှင့် စစ်ဆေးမှုသည် သင်တန်းအလိုက် ကွဲသည်။'],
-            'Will I receive a PECB certificate?' => ['PECB လက်မှတ် ရမလား။', 'PECB အသိအမှတ်ပြုလက်မှတ်သည် သက်ဆိုင်ရာ အစီအစဉ်စည်းကမ်း၊ စာမေးပွဲ၊ အတွေ့အကြုံနှင့် အခြားအရည်အချင်းအပေါ် မူတည်သည်။ သင်တန်းတက်ရုံဖြင့် လက်မှတ်ရသည် မဟုတ်ပါ။'],
-            'Can my organisation enrol a group?' => ['အဖွဲ့လိုက် စာရင်းသွင်းလို့ရလား။', 'ရပါသည်။ အဖွဲ့လိုက်စာရင်းသွင်းမှု၊ ကိုက်ညီသော သင်ယူမှုအစီအစဉ်နှင့် ကုမ္ပဏီအတွင်း ပို့ချမှုကို မေးနိုင်သည်။'],
-            'Can I receive support in Myanmar language?' => ['မြန်မာဘာသာ အကူအညီ ရနိုင်လား။', 'ရွေးသော သင်တန်းအတွက် မြန်မာဘာသာ သင်ယူသူအကူအညီနှင့် ဖြည့်စွက်ရှင်းပြချက်ကို မေးပါ။ တရားဝင်သင်တန်းနှင့် စာမေးပွဲဘာသာစကားက မတူနိုင်ပါ။'],
+            ['How do I attend, and can I study while working?', 'Most courses are arranged for working professionals. Depending on the course, you can join live online or study at your own pace. Ask MIS about the current intake and timetable.', 'သင်တန်းများကို မည်သို့ တက်ရောက်ရမည်နည်း။ အလုပ်တစ်ဖက်ဖြင့် တက်ရောက်နိုင်ပါသလား။', 'သင်တန်းအများစုကို လုပ်ငန်းခွင်ဝင်နေသော ပညာရှင်များအတွက် အဆင်ပြေစေရန် စီစဉ်ပေးထားပါသည်။ ရွေးချယ်ထားသည့် သင်တန်းအမျိုးအစားပေါ် မူတည်၍ Online (Live) သို့မဟုတ် Self-paced (မိမိအဆင်ပြေသည့်အချိန် လေ့လာနိုင်သော) ပုံစံဖြင့် တက်ရောက်နိုင်ပါသည်။ လက်ရှိဖွင့်လှစ်မည့် သင်တန်းအပတ်စဉ်နှင့် အချိန်ဇယားကို ဆက်သွယ်မေးမြန်းနိုင်ပါသည်။'],
+            ['Which routes are available for ISO and PECB courses?', 'There are two main routes. The Implementer route is for putting a management system in place, and the Auditor route is for assessing it. The choice depends on your role and goal.', 'ISO နှင့် PECB သင်တန်းများတွင် မည်သည့်လမ်းကြောင်းများကို ရွေးချယ်နိုင်ပါသနည်း။', 'မိမိ၏ လုပ်ငန်းတာဝန်နှင့် ရည်မှန်းချက်ပေါ် မူတည်၍ စီမံခန့်ခွဲမှုစနစ်ကို အကောင်အထည်ဖော်မည့် Implementer လမ်းကြောင်းနှင့် စစ်ဆေးအကဲဖြတ်မည့် Auditor လမ်းကြောင်း ဟူ၍ အဓိကလမ်းကြောင်း (၂) ခု ခွဲခြားသင်ကြားပေးပါသည်။'],
+            ['Are course fees published as a final price?', 'Course fees are not published as a final price on this website. MIS confirms the amount payable before you pay.', 'သင်တန်းကြေးကို ဝက်ဘ်ဆိုက်တွင် အပြီးအစီးဈေးအဖြစ် ဖော်ပြထားပါသလား။', 'သင်တန်းကြေးကို ဝက်ဘ်ဆိုက်တွင် အပြီးအစီးဈေးအဖြစ် မဖော်ပြထားပါ။ ငွေပေးချေမှု မပြုလုပ်မီ ကျသင့်ငွေပမာဏကို MIS မှ ပြန်လည်အတည်ပြုပေးပါမည်။'],
+            ['Can you arrange corporate training?', 'Yes. In-house courses can be arranged for an organisation, based on the number of participants and the topics to be covered.', 'ကုမ္ပဏီ သို့မဟုတ် အဖွဲ့အစည်းလိုက် (Corporate Training) သီးသန့် စီစဉ်ပေးပါသလား။', 'ဟုတ်ကဲ့၊ စီစဉ်ပေးပါသည်။ အဖွဲ့အစည်းများ၏ လိုအပ်ချက်နှင့် ကိုက်ညီသော In-house သင်တန်းများကို ဝန်ထမ်းအရေအတွက်နှင့် သင်ကြားမည့် ခေါင်းစဉ်များပေါ် မူတည်၍ သီးသန့်ညှိနှိုင်း စီစဉ်ပေးလျက်ရှိပါသည်။'],
+            ['Will I receive an internationally recognised certificate?', 'Depending on the programme, you may receive a certificate of attendance, or an official certificate from an organisation such as PECB or KYC Lookup if you pass the relevant examination. Enrolment alone does not guarantee a certificate.', 'သင်တန်းပြီးဆုံးပါက နိုင်ငံတကာအသိအမှတ်ပြု လက်မှတ် (Certificate) ရရှိပါမည်လား။', 'ရွေးချယ်ထားသည့် သင်တန်းအစီအစဉ်အလိုက် သင်တန်းတက်ရောက်မှု ပြီးဆုံးခြင်း လက်မှတ် (Certificate of Attendance) သို့မဟုတ် သက်ဆိုင်ရာ စာမေးပွဲအောင်မြင်ပါက PECB / KYC Lookup စသည့် နိုင်ငံတကာအဖွဲ့အစည်းများမှ ထုတ်ပေးသော တရားဝင် အသိအမှတ်ပြု လက်မှတ်များကို ရရှိမည် ဖြစ်ပါသည်။'],
         ];
 
-        foreach ($rows as $question => [$questionMy, $answerMy]) {
-            Faq::query()->where('question', $question)->update([
-                'question_my' => $questionMy,
-                'answer_my' => $answerMy,
-            ]);
+        $keep = [];
+        foreach ($rows as $index => [$question, $answer, $questionMy, $answerMy]) {
+            Faq::query()->updateOrCreate(
+                ['question' => $question],
+                [
+                    'answer' => $answer,
+                    'question_my' => $questionMy,
+                    'answer_my' => $answerMy,
+                    'sort_order' => $index + 1,
+                ]
+            );
+            $keep[] = $question;
         }
+
+        Faq::query()->whereNotIn('question', $keep)->delete();
     }
 }

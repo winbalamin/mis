@@ -19,31 +19,43 @@ class CourseController extends Controller
             $provider = '';
         }
 
-        $categories = Category::query()
+        $filters = Category::query()
             ->when($provider !== '', fn ($query) => $query->where('provider', $provider))
-            ->when($categorySlug !== '', fn ($query) => $query->where('slug', $categorySlug))
-            ->with(['courses' => function ($query) use ($search) {
-                if ($search === '') {
-                    return;
-                }
-
-                $query->where(function ($query) use ($search) {
-                    $query->where('name', 'like', "%{$search}%")
-                        ->orWhere('standard_code', 'like', "%{$search}%")
-                        ->orWhere('summary', 'like', "%{$search}%");
-                });
-            }])
+            ->withCount('courses')
+            ->orderByRaw("CASE provider WHEN 'mis' THEN 1 WHEN 'kyc' THEN 2 WHEN 'pecb_skills' THEN 3 ELSE 4 END")
             ->orderBy('sort_order')
             ->get()
-            ->filter(fn (Category $category) => $search === '' || $category->courses->isNotEmpty())
+            ->filter(fn (Category $category) => $category->courses_count > 0)
             ->values();
 
-        return view('courses.index', [
-            'categories' => $categories,
-            'filters' => Category::query()
+        $listing = $categorySlug !== '' || $search !== '' || $filters->count() <= 1;
+        $activeCategory = $filters->firstWhere('slug', $categorySlug);
+
+        $courses = null;
+        if ($listing) {
+            $courses = Course::query()
+                ->with('category')
                 ->when($provider !== '', fn ($query) => $query->where('provider', $provider))
+                ->when($activeCategory, fn ($query) => $query->where('category_id', $activeCategory->id))
+                ->when($search !== '', function ($query) use ($search) {
+                    $query->where(function ($query) use ($search) {
+                        $query->where('name', 'like', "%{$search}%")
+                            ->orWhere('name_my', 'like', "%{$search}%")
+                            ->orWhere('standard_code', 'like', "%{$search}%")
+                            ->orWhere('summary', 'like', "%{$search}%");
+                    });
+                })
                 ->orderBy('sort_order')
-                ->get(),
+                ->orderBy('name')
+                ->paginate(12)
+                ->withQueryString();
+        }
+
+        return view('courses.index', [
+            'filters' => $filters,
+            'courses' => $courses,
+            'listing' => $listing,
+            'activeCategory' => $activeCategory,
             'search' => $search,
             'categorySlug' => $categorySlug,
             'provider' => $provider,

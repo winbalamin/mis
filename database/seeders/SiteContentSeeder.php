@@ -163,24 +163,24 @@ class SiteContentSeeder extends Seeder
 
         $faqs = [
             [
-                'Are the courses fully online?',
-                'Delivery depends on the programme. Options may include self-paced online learning, instructor-led virtual sessions, classroom training, or a blend. Ask about the current intake.',
+                'How do I attend, and can I study while working?',
+                'Most courses are arranged for working professionals. Depending on the course, you can join live online or study at your own pace. Ask MIS about the current intake and timetable.',
             ],
             [
-                'Can I study while working full-time?',
-                'Many pathways are designed for working professionals. Study hours, access periods, and assessment requirements vary by course.',
+                'Which routes are available for ISO and PECB courses?',
+                'There are two main routes. The Implementer route is for putting a management system in place, and the Auditor route is for assessing it. The choice depends on your role and goal.',
             ],
             [
-                'Will I receive a PECB certificate?',
-                'PECB certification depends on the applicable programme requirements, examination, experience, and other eligibility criteria. Enrolling on a course does not by itself guarantee a certificate.',
+                'Are course fees published as a final price?',
+                'Course fees are not published as a final price on this website. MIS confirms the amount payable before you pay.',
             ],
             [
-                'Can my organisation enrol a group?',
-                'Yes. Organisations can ask about group enrolment, a tailored learning plan, and corporate or in-house delivery.',
+                'Can you arrange corporate training?',
+                'Yes. In-house courses can be arranged for an organisation, based on the number of participants and the topics to be covered.',
             ],
             [
-                'Can I receive support in Myanmar language?',
-                'Ask about Myanmar-language learner support and supplementary explanation for the course you choose. The official course and examination language may still vary.',
+                'Will I receive an internationally recognised certificate?',
+                'Depending on the programme, you may receive a certificate of attendance, or an official certificate from an organisation such as PECB or KYC Lookup if you pass the relevant examination. Enrolment alone does not guarantee a certificate.',
             ],
         ];
 

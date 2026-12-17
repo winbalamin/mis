@@ -13,6 +13,11 @@
         'mis' => __('site.courses.iso_lede'),
         default => __('site.courses.lede'),
     };
+    $providerLabels = [
+        'mis' => __('site.courses.iso'),
+        'kyc' => __('site.courses.kyc'),
+        'pecb_skills' => __('site.courses.skills'),
+    ];
 @endphp
 
 @section('title', $heading.' | '.config('mis.institute'))
@@ -30,47 +35,75 @@
                 <a href="{{ route('courses.index', ['provider' => 'kyc']) }}" @class(['active' => $provider === 'kyc'])>{{ __('site.courses.kyc') }}</a>
                 <a href="{{ route('courses.index', ['provider' => 'pecb_skills']) }}" @class(['active' => $provider === 'pecb_skills'])>{{ __('site.courses.skills') }}</a>
             </div>
-            <form class="search" method="GET" action="{{ route('courses.index') }}" style="margin-top:8px; max-width:560px">
+            <form class="search" method="GET" action="{{ route('courses.index') }}">
                 @if ($provider)<input type="hidden" name="provider" value="{{ $provider }}">@endif
-                @if ($categorySlug)<input type="hidden" name="category" value="{{ $categorySlug }}">@endif
                 <input type="search" name="q" value="{{ $search }}" placeholder="{{ __('site.courses.search') }}" aria-label="{{ __('site.courses.search') }}">
                 <button class="btn green" type="submit">{{ __('site.courses.search_button') }}</button>
             </form>
-            @if ($filters->isNotEmpty())
-                <div class="filters">
-                    <a href="{{ route('courses.index', array_filter(['provider' => $provider, 'q' => $search])) }}" @class(['active' => $categorySlug === ''])>{{ __('site.courses.all_areas') }}</a>
-                    @foreach ($filters as $filter)
-                        <a href="{{ route('courses.index', array_filter(['provider' => $provider, 'category' => $filter->slug, 'q' => $search])) }}" @class(['active' => $categorySlug === $filter->slug])>{{ $filter->tr('name') }}</a>
-                    @endforeach
-                </div>
+            @if ($listing && $filters->count() > 1)
+                <form class="area-filter" method="GET" action="{{ route('courses.index') }}">
+                    @if ($provider)<input type="hidden" name="provider" value="{{ $provider }}">@endif
+                    @if ($search)<input type="hidden" name="q" value="{{ $search }}">@endif
+                    <label>
+                        <span>{{ __('site.courses.area') }}</span>
+                        <select name="category" aria-label="{{ __('site.courses.area') }}" onchange="this.form.requestSubmit()">
+                            <option value="">{{ __('site.courses.all_areas') }}</option>
+                            @foreach ($filters as $filter)
+                                <option value="{{ $filter->slug }}" @selected($categorySlug === $filter->slug)>{{ $filter->tr('name') }}</option>
+                            @endforeach
+                        </select>
+                    </label>
+                </form>
             @endif
         </div>
     </section>
 
     <section class="band">
         <div class="wrap catalog">
-            @forelse ($categories as $category)
-                <section>
+            @if ($listing)
+                @if ($activeCategory)
                     <div class="catalog-head">
                         <div>
-                            <h2>{{ $category->tr('name') }}</h2>
-                            <p class="lede">{{ $category->tr('summary') }}</p>
+                            <h2>{{ $activeCategory->tr('name') }}</h2>
+                            @if ($activeCategory->tr('summary'))
+                                <p class="lede">{{ $activeCategory->tr('summary') }}</p>
+                            @endif
                         </div>
                     </div>
-                    <div class="card-grid">
-                        @foreach ($category->courses as $course)
-                            <a class="card" href="{{ route('courses.show', $course->slug) }}">
-                                <span class="tag">{{ $course->priceLabel() ?: $course->standard_code }}</span>
-                                <h3>{{ $course->tr('name') }}</h3>
-                                <p>{{ $course->tr('summary') }}</p>
-                                <span class="more">{{ __('site.courses.details') }}</span>
-                            </a>
+                @endif
+
+                @if ($courses->isEmpty())
+                    <p class="lede">{{ __('site.courses.empty') }} <a href="{{ route('courses.index', array_filter(['provider' => $provider])) }}">{{ __('site.courses.full') }}</a></p>
+                @else
+                    <p class="result-count">{{ __('site.courses.results', ['count' => $courses->total()]) }}</p>
+                    <div class="course-list">
+                        @foreach ($courses as $course)
+                            @include('partials.course-row', ['course' => $course, 'showCategory' => $activeCategory === null])
                         @endforeach
                     </div>
-                </section>
-            @empty
-                <p class="lede">{{ __('site.courses.empty') }} <a href="{{ route('courses.index') }}">{{ __('site.courses.full') }}</a></p>
-            @endforelse
+                    @include('partials.pagination', ['paginator' => $courses])
+                @endif
+            @else
+                <p class="lede">{{ __('site.courses.choose_area') }}</p>
+                @foreach ($filters->groupBy('provider') as $groupProvider => $group)
+                    <section>
+                        @if ($provider === '')
+                            <h2 class="catalog-label">{{ $providerLabels[$groupProvider] ?? $groupProvider }}</h2>
+                        @endif
+                        <div class="topic-grid">
+                            @foreach ($group as $filter)
+                                <a class="category-link" href="{{ route('courses.index', array_filter(['provider' => $provider !== '' ? $provider : $filter->provider, 'category' => $filter->slug])) }}">
+                                    <strong>{{ $filter->tr('name') }}</strong>
+                                    @if ($filter->tr('summary'))
+                                        <p>{{ $filter->tr('summary') }}</p>
+                                    @endif
+                                    <span>{{ $filter->courses_count }} {{ $filter->courses_count === 1 ? __('site.home.one_course') : __('site.home.many_courses') }}</span>
+                                </a>
+                            @endforeach
+                        </div>
+                    </section>
+                @endforeach
+            @endif
         </div>
     </section>
 @endsection

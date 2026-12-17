@@ -15,11 +15,11 @@ class BlogSeeder extends Seeder
                 'title' => 'How MIS enrols KYC Lookup courses in Myanmar',
                 'title_my' => 'မြန်မာနိုင်ငံတွင် MIS က KYC Lookup သင်တန်းများကို ဘယ်လို စာရင်းသွင်းပေးသလဲ',
                 'excerpt' => 'MIS sells KYC Lookup AML and KYC courses as a representative. Here is what the learner gets, and what MIS confirms before you pay.',
-                'excerpt_my' => 'MIS သည် KYC Lookup ၏ AML နှင့် KYC သင်တန်းများကို ကိုယ်စားလှယ်အဖြစ် ရောင်းသည်။ သင်ယူသူ ဘာရမလဲ၊ ငွေမပေးမီ MIS က ဘာအတည်ပြုမလဲ။',
+                'excerpt_my' => 'MIS သည် KYC Lookup ၏ AML နှင့် KYC သင်တန်းများကို ကိုယ်စားလှယ်အဖြစ် ချိတ်ဆက်ဖွင့်လှစ်ပေးပါသည်။ သင်ယူသူ ဘာရမလဲ၊ စာရင်းမသွင်းမီ MIS က ဘာအတည်ပြုမလဲ။',
                 'body' => <<<'TXT'
 Banks, fintech teams, law firms, and property businesses in Myanmar are being asked harder questions about customers, beneficial owners, and the source of funds. KYC Lookup publishes CPD-accredited online courses for that work. MIS Company Limited offers those courses as a KYC Lookup representative.
 
-The course content, assessment, and CPD certificate come from KYC Lookup. MIS helps you choose a course, confirm the fee, and complete enrolment for an individual or a team. The prices shown on this website are KYC Lookup's published list prices in pounds. MIS confirms the amount payable in Myanmar before any payment.
+The course content, assessment, and CPD certificate come from KYC Lookup. MIS helps you choose a course and complete enrolment for an individual or a team.
 
 A useful starting point is Introduction to Anti-Money Laundering, Introduction to Know Your Customer, or the senior-management course if you oversee the programme rather than operate it. Sector courses, including legal, accountancy, credit, and real estate, are for teams that need the obligation explained in the language of their work.
 
@@ -28,7 +28,7 @@ TXT,
                 'body_my' => <<<'TXT'
 မြန်မာနိုင်ငံရှိ ဘဏ်၊ fintech၊ ဥပဒေရုံးနှင့် အိမ်ခြံမြေလုပ်ငန်းများကို ဖောက်သည်၊ အကျိုးခံစားခွင့်ပိုင်ရှင်နှင့် ငွေကြေးရင်းမြစ်အကြောင်း ပိုပြင်းထန်သော မေးခွန်းများ မေးလာသည်။ KYC Lookup က ထိုလုပ်ငန်းအတွက် CPD အသိအမှတ်ပြု အွန်လိုင်းသင်တန်းများ ထုတ်သည်။ MIS Company Limited သည် ထိုသင်တန်းများကို KYC Lookup ကိုယ်စားလှယ်အဖြစ် ပေးသည်။
 
-သင်ခန်းစာ၊ စစ်ဆေးမှုနှင့် CPD လက်မှတ်သည် KYC Lookup မှ ဖြစ်သည်။ သင်တန်းရွေးခြင်း၊ ကြေးအတည်ပြုခြင်းနှင့် တစ်ဦးချင်း သို့မဟုတ် အဖွဲ့ စာရင်းသွင်းခြင်းကို MIS က ကူညီသည်။ ဤဝက်ဘ်ဆိုက်တွင် ဖော်ပြသော ဈေးနှုန်းများသည် KYC Lookup က ပေါင်ဖြင့် ထုတ်ပြန်ထားသော စာရင်းဈေးများ ဖြစ်သည်။ မြန်မာနိုင်ငံတွင် ပေးချေရမည့် ပမာဏကို ငွေမပေးမီ MIS က အတည်ပြုသည်။
+သင်ခန်းစာ၊ စစ်ဆေးမှုနှင့် CPD လက်မှတ်သည် KYC Lookup မှ ဖြစ်သည်။ သင်တန်းရွေးခြင်းနှင့် တစ်ဦးချင်း သို့မဟုတ် အဖွဲ့ စာရင်းသွင်းခြင်းကို MIS က ကူညီသည်။
 
 အစပြုရန် သင့်တော်သည်မှာ ငွေကြေးခဝါချမှု တားဆီးရေး မိတ်ဆက်၊ ဖောက်သည်ကို သိရှိခြင်း မိတ်ဆက်၊ သို့မဟုတ် အစီအစဉ်ကို ကြီးကြပ်သူများအတွက် အကြီးတန်းစီမံခန့်ခွဲမှုသင်တန်း ဖြစ်သည်။ ဥပဒေ၊ စာရင်းကိုင်၊ ချေးငွေနှင့် အိမ်ခြံမြေသင်တန်းများသည် မိမိလုပ်ငန်းဘာသာစကားဖြင့် တာဝန်ကို နားလည်လိုသော အဖွဲ့များအတွက် ဖြစ်သည်။
 
@@ -78,9 +78,9 @@ If your task is one control, one technique, or a new topic such as AI governance
 Tell MIS the job, the deadline, and whether you are buying one seat or a team. We will reply with the course that fits, the delivery option, and the fee to confirm.
 TXT,
                 'body_my' => <<<'TXT'
-အလုပ်က ဖောက်သည်၊ အကျိုးခံစားခွင့်ပိုင်ရှင် သို့မဟုတ် ငွေပေးချေမှုကို နားလည်ရန်ဖြစ်လျှင် KYC Lookup သင်တန်းမှ စပါ။ ဖောက်သည်ကို သိရှိခြင်း မိတ်ဆက်နှင့် ကြွယ်ဝမှုရင်းမြစ်၊ ငွေကြေးရင်းမြစ်သည် ပထမစုံတွဲအဖြစ် သုံးလေ့ရှိသည်။ ထိုလုပ်ငန်းကို ကြီးကြပ်ရသော အကြီးတန်းမန်နေဂျာများသည် လေ့လာသူများနှင့် တူညီသော မိတ်ဆက်ကို မတက်ဘဲ ဘုတ်အဖွဲ့နှင့် အကြီးတန်းစီမံခန့်ခွဲမှုသင်တန်းကို ကြည့်သင့်သည်။
+အလုပ်က ဖောက်သည်၊ အကျိုးခံစားခွင့်ရှိသော ပိုင်ရှင် သို့မဟုတ် ငွေပေးချေမှုကို နားလည်ရန်ဖြစ်လျှင် KYC Lookup သင်တန်းမှ စပါ။ ဖောက်သည်စိစစ်သိရှိခြင်း (KYC) မိတ်ဆက်နှင့် ကြွယ်ဝမှုရင်းမြစ်၊ ငွေကြေးရင်းမြစ်သည် ပထမစုံတွဲအဖြစ် သုံးလေ့ရှိသည်။ ထိုလုပ်ငန်းကို ကြီးကြပ်ရသော အကြီးတန်းမန်နေဂျာများသည် လေ့လာသူများနှင့် တူညီသော မိတ်ဆက်ကို မတက်ဘဲ ဘုတ်အဖွဲ့နှင့် အကြီးတန်းစီမံခန့်ခွဲမှုသင်တန်းကို ကြည့်သင့်ပါသည်။
 
-အလုပ်က စီမံခန့်ခွဲမှုစနစ်ဖြစ်လျှင် ISO စာရင်းကို သုံးပါ။ အဖွဲ့အစည်းအများစုက အရင်မေးသော လမ်းကြောင်းများမှာ ISO/IEC 27001၊ ISO 9001၊ ISO 22301၊ ISO 31000၊ ISO 37001 နှင့် ISO 37301 ဖြစ်သည်။ ပြင်ဆင်မည့် ရာထူးကို သိမှသာ အတွင်းပိုင်းစာရင်းစစ်၊ ဦးဆောင်စာရင်းစစ် သို့မဟုတ် စာရွက်စာတမ်း အကောင်အထည်ဖော်သူ လမ်းကြောင်းကို ထပ်ထည့်ပါ။
+အလုပ်က စီမံခန့်ခွဲမှုစနစ်ဖြစ်လျှင် ISO စာရင်းကို သုံးပါ။ အဖွဲ့အစည်းအများစုက အရင်မေးသော လမ်းကြောင်းများမှာ ISO/IEC 27001၊ ISO 9001၊ ISO 22301၊ ISO 31000၊ ISO 37001 နှင့် ISO 37301 ဖြစ်သည်။ ပြင်ဆင်မည့် ရာထူးကို သိမှသာ Internal Auditor၊ Lead Auditor သို့မဟုတ် Implementer လမ်းကြောင်းကို ထပ်ထည့်ပါ။
 
 အလုပ်က ထိန်းချုပ်မှုတစ်ခု၊ နည်းလမ်းတစ်ခု၊ သို့မဟုတ် ဉာဏ်ရည်တု အုပ်ချုပ်မှုကဲ့သို့ ခေါင်းစဉ်သစ်ဖြစ်လျှင် PECB Skills သင်တန်းကို သုံးပါ။ ပိုတိုပြီး အချိန်ပြည့်အလုပ်ဘေးတွင် ပြီးနိုင်သည်။ ပိုရှည်သော အသိအမှတ်ပြုလမ်းကြောင်းကို အစားမထိုးပါ။
 

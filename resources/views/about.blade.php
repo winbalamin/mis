@@ -58,7 +58,6 @@
                         <p class="meta">{{ collect([$pathway->tr('duration'), $pathway->tr('certification')])->filter()->join(' · ') }}</p>
                         <h3>{{ $pathway->tr('name') }}</h3>
                         <p>{{ $pathway->tr('summary') }}</p>
-                        @if ($pathway->highlight)<p><strong>{{ $pathway->tr('highlight') }}</strong></p>@endif
                     </article>
                 @endforeach
             </div>

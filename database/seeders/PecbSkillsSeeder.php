@@ -83,9 +83,13 @@ class PecbSkillsSeeder extends Seeder
                 $featuredUsed[$topic] = true;
             }
 
-            Course::query()->updateOrCreate(
-                ['slug' => 'skills-'.Str::slug($row['title'])],
-                [
+            $course = Course::query()->firstOrNew([
+                'source_url' => 'https://pecb.com/en/skills/course?id='.$row['id'],
+            ]);
+            if (! $course->exists) {
+                $course->slug = 'skills-'.Str::slug($row['title']);
+            }
+            $course->fill([
                     'category_id' => $categories[$topic]->id,
                     'provider' => 'pecb_skills',
                     'name' => $row['title'],
@@ -100,8 +104,8 @@ class PecbSkillsSeeder extends Seeder
                     'lessons' => $lessons,
                     'duration_hours' => $row['hours'],
                     'source_url' => 'https://pecb.com/en/skills/course?id='.$row['id'],
-                ]
-            );
+            ]);
+            $course->save();
         }
     }
 }

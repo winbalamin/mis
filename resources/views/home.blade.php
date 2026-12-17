@@ -8,7 +8,7 @@
         <div class="wrap hero-grid">
             <div>
                 <span class="kicker">{{ __('site.home.kicker') }}</span>
-                <h1>{{ __('site.home.title') }}</h1>
+                <h1>{!! str_replace('ပုံဖော်ပါ။', '<span class="keep">ပုံဖော်ပါ။</span>', e(__('site.home.title'))) !!}</h1>
                 <p class="lede">{{ __('site.home.lede') }}</p>
                 <div class="hero-actions">
                     <a class="btn" href="{{ route('courses.index', ['provider' => 'mis']) }}">{{ __('site.home.explore') }}</a>
@@ -72,14 +72,9 @@
                 <h2>{{ __('site.home.kyc_title') }}</h2>
                 <p class="lede">{{ __('site.home.kyc_text') }}</p>
             </div>
-            <div class="card-grid">
+            <div class="course-list">
                 @foreach ($kycCourses as $course)
-                    <a class="card" href="{{ route('courses.show', $course->slug) }}">
-                        <span class="tag">{{ $course->priceLabel() }}</span>
-                        <h3>{{ $course->tr('name') }}</h3>
-                        <p>{{ $course->tr('summary') }}</p>
-                        <span class="more">{{ __('site.home.view_course') }}</span>
-                    </a>
+                    @include('partials.course-row', ['course' => $course, 'more' => __('site.home.view_course')])
                 @endforeach
             </div>
             <p style="margin-top:18px"><a class="btn green" href="{{ route('courses.index', ['provider' => 'kyc']) }}">{{ __('site.home.all_kyc') }}</a></p>
@@ -93,13 +88,9 @@
                 <h2>{{ __('site.home.skills_title') }}</h2>
                 <p class="lede">{{ __('site.home.skills_text') }}</p>
             </div>
-            <div class="card-grid">
+            <div class="course-list">
                 @foreach ($skillCourses as $course)
-                    <a class="card" href="{{ route('courses.show', $course->slug) }}">
-                        <h3>{{ $course->tr('name') }}</h3>
-                        <p>{{ $course->tr('summary') }}</p>
-                        <span class="more">{{ __('site.home.view_course') }}</span>
-                    </a>
+                    @include('partials.course-row', ['course' => $course, 'more' => __('site.home.view_course')])
                 @endforeach
             </div>
             <p style="margin-top:18px"><a class="btn green" href="{{ route('courses.index', ['provider' => 'pecb_skills']) }}">{{ __('site.home.all_skills') }}</a></p>
@@ -113,14 +104,9 @@
                 <h2>{{ __('site.home.featured_title') }}</h2>
                 <p class="lede">{{ __('site.home.featured_text') }}</p>
             </div>
-            <div class="card-grid">
+            <div class="course-list">
                 @foreach ($featured as $course)
-                    <a class="card" href="{{ route('courses.show', $course->slug) }}">
-                        @if ($course->standard_code)<span class="tag">{{ $course->standard_code }}</span>@endif
-                        <h3>{{ $course->tr('name') }}</h3>
-                        <p>{{ $course->tr('summary') }}</p>
-                        <span class="more">{{ __('site.home.view_course') }}</span>
-                    </a>
+                    @include('partials.course-row', ['course' => $course, 'more' => __('site.home.view_course')])
                 @endforeach
             </div>
         </div>
@@ -142,17 +128,6 @@
                     </article>
                 @endforeach
             </div>
-            @php $offer = $pathways->first(fn ($pathway) => filled($pathway->highlight)); @endphp
-            @if ($offer)
-                <div class="offer">
-                    <div>
-                        <span class="kicker">{{ __('site.home.list_price') }}</span>
-                        <h2>{{ $offer->tr('name') }}</h2>
-                        <p>{{ $offer->tr('highlight') }}</p>
-                    </div>
-                    <a class="btn" href="{{ route('contact', ['program' => 'Lead Auditor Course']) }}">{{ __('site.nav.enquire') }}</a>
-                </div>
-            @endif
         </div>
     </section>
 
@@ -236,6 +211,7 @@
             <div class="section-head">
                 <span class="kicker">{{ __('site.home.faq_kicker') }}</span>
                 <h2>{{ __('site.home.faq_title') }}</h2>
+                <p class="lede">{{ __('site.home.faq_lede') }}</p>
             </div>
             <div class="faq">
                 @foreach ($faqs as $faq)

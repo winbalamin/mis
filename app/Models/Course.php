@@ -39,17 +39,7 @@ class Course extends Model
 
     public function priceLabel(): ?string
     {
-        if ($this->provider === 'pecb_skills' || $this->price_amount === null) {
-            return null;
-        }
-
-        $amount = number_format((float) $this->price_amount, 0);
-
-        return match ($this->price_currency) {
-            'GBP' => '£'.$amount,
-            'USD' => 'USD '.$amount,
-            default => trim($this->price_currency.' '.$amount),
-        };
+        return null;
     }
 
     public function category(): BelongsTo
