@@ -36,6 +36,25 @@ class PecbSkillsSeeder extends Seeder
         ];
         $featuredUsed = [];
 
+        $topicCopy = [
+            'Governance, Risk, and Compliance' => [
+                'name_my' => 'Governance, Risk & Compliance (GRC) ကျွမ်းကျင်မှုများကို မြှင့်တင်ပါ။',
+                'summary_my' => 'PECB Skills သင်တန်းတိုများဖြင့် အဖွဲ့အစည်းအုပ်ချုပ်မှု၊ စွန့်စားမှုစီမံခန့်ခွဲမှုနှင့် စည်းမျဉ်းလိုက်နာမှုဆိုင်ရာ လက်တွေ့ကျွမ်းကျင်မှုများကို မြှင့်တင်ပါ။',
+            ],
+            'Management Systems Auditing' => [
+                'name_my' => 'စီမံခန့်ခွဲမှုစနစ် စာရင်းစစ်ဆေးခြင်း (Management Systems Auditing)',
+                'summary_my' => 'စီမံခန့်ခွဲမှုစနစ်များကို စစ်ဆေးအကဲဖြတ်ရာတွင် လိုအပ်သော လက်တွေ့ကျွမ်းကျင်မှုများ မြှင့်တင်နိုင်ရန် PECB Skills သင်တန်းတိုများကို MIS မှ မြန်မာနိုင်ငံရှိ ပညာရှင်များနှင့် အဖွဲ့အစည်းများအတွက် ပံ့ပိုးပေးပါသည်။',
+            ],
+            'CMMC Compliance' => [
+                'name_my' => 'CMMC လိုက်နာမှု (CMMC Compliance)',
+                'summary_my' => 'Cybersecurity Maturity Model Certification (CMMC) ဆိုင်ရာ လိုက်နာမှုလိုအပ်ချက်များနှင့် ဆိုက်ဘာလုံခြုံရေး ကျွမ်းကျင်မှုများကို မြှင့်တင်ရန် PECB Skills သင်တန်းတိုများကို MIS မှ မြန်မာနိုင်ငံရှိ ပညာရှင်များနှင့် အဖွဲ့အစည်းများအတွက် ပံ့ပိုးပေးပါသည်။',
+            ],
+            'NIST Cybersecurity Framework' => [
+                'name_my' => 'NIST ဆိုက်ဘာလုံခြုံရေး မူဘောင် (NIST Cybersecurity Framework)',
+                'summary_my' => 'NIST Cybersecurity Framework (NIST CSF) ဆိုင်ရာ အသိပညာနှင့် လက်တွေ့ကျွမ်းကျင်မှုများ မြှင့်တင်နိုင်ရန် PECB Skills သင်တန်းတိုများကို MIS မှ မြန်မာနိုင်ငံရှိ ပညာရှင်များနှင့် အဖွဲ့အစည်းများအတွက် ပံ့ပိုးပေးပါသည်။',
+            ],
+        ];
+
         $rows = json_decode(file_get_contents(database_path('data/pecb_skills.json')), true);
         $categories = [];
 
@@ -49,9 +68,9 @@ class PecbSkillsSeeder extends Seeder
                     [
                         'provider' => 'pecb_skills',
                         'name' => $topic,
-                        'name_my' => $topicMy,
+                        'name_my' => $topicCopy[$topic]['name_my'] ?? $topicMy,
                         'summary' => 'Short PECB Skills courses in this field. Each course is sold by MIS for learners and teams in Myanmar.',
-                        'summary_my' => 'ဤနယ်ပယ်ရှိ PECB Skills သင်တန်းတိုများ။ သင်တန်းတစ်ခုစီကို မြန်မာနိုင်ငံရှိ သင်ယူသူနှင့် အဖွဲ့များအတွက် MIS မှ ရောင်းချသည်။',
+                        'summary_my' => $topicCopy[$topic]['summary_my'] ?? 'ဤနယ်ပယ်ရှိ PECB Skills သင်တန်းတိုများ။ သင်တန်းတစ်ခုစီကို မြန်မာနိုင်ငံရှိ သင်ယူသူနှင့် အဖွဲ့များအတွက် MIS မှ ရောင်းချသည်။',
                         'sort_order' => count($categories),
                     ]
                 );
@@ -73,7 +92,7 @@ class PecbSkillsSeeder extends Seeder
                     'name_my' => $row['title'],
                     'standard_code' => 'PECB Skills',
                     'summary' => "A short PECB Skills course in {$topic}. About {$hours} hours across {$lessons} lessons, taught as a skills pathway and offered by MIS in Myanmar.",
-                    'summary_my' => "{$topicMy} ဆိုင်ရာ PECB Skills သင်တန်းတို။ သင်ခန်းစာ {$lessons} ခု၊ ခန့်မှန်း {$hours} နာရီ။ မြန်မာနိုင်ငံတွင် MIS မှ စာရင်းသွင်းပေးသည်။",
+                    'summary_my' => "{$topicMy} ဆိုင်ရာ PECB Skills သင်တန်းတို။ သင်ခန်းစာ {$lessons} ခု၊ ခန့်မှန်း {$hours} နာရီ။ MIS စာရင်းသွင်းတက်ရောက်နိုင်ပါသည်။",
                     'is_featured' => $featured,
                     'sort_order' => $index + 1,
                     'price_amount' => $row['price'],

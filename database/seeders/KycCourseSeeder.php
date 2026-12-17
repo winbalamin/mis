@@ -17,7 +17,7 @@ class KycCourseSeeder extends Seeder
                 'name' => 'KYC Lookup AML & KYC',
                 'name_my' => 'KYC Lookup AML နှင့် KYC',
                 'summary' => 'CPD-accredited AML and KYC courses from KYC Lookup. MIS enrols learners in Myanmar as a KYC Lookup representative.',
-                'summary_my' => 'KYC Lookup ၏ CPD အသိအမှတ်ပြု AML နှင့် KYC သင်တန်းများ။ MIS သည် မြန်မာနိုင်ငံတွင် KYC Lookup ကိုယ်စားလှယ်အဖြစ် စာရင်းသွင်းပေးသည်။',
+                'summary_my' => 'KYC Lookup ၏ CPD အသိအမှတ်ပြု သင်တန်းများကို မြန်မာနိုင်ငံမှ MIS နှင့်အတူ လွယ်ကူစွာ စာရင်းသွင်းတက်ရောက်နိုင်ပါသည်။',
                 'sort_order' => 1,
             ]
         );
