@@ -11,7 +11,7 @@
                 <h1>{!! str_replace('ပုံဖော်ပါ။', '<span class="keep">ပုံဖော်ပါ။</span>', e(__('site.home.title'))) !!}</h1>
                 <p class="lede">{{ __('site.home.lede') }}</p>
                 <div class="hero-actions">
-                    <a class="btn" href="{{ route('courses.index', ['provider' => 'mis']) }}">{{ __('site.home.explore') }}</a>
+                    <a class="btn" href="{{ route('courses.index') }}">{{ __('site.home.explore') }}</a>
                     <a class="btn outline" href="{{ route('contact') }}">{{ __('site.home.request') }}</a>
                 </div>
                 <p class="hero-note">{{ __('site.home.note') }}</p>

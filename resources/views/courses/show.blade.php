@@ -12,18 +12,30 @@
             </p>
             <span class="tag">{{ $course->standard_code }}</span>
             <h1>{{ $course->tr('name') }}</h1>
-            <p class="lede">{{ $course->tr('summary') }}</p>
-            @if ($course->priceLabel())
-                <p class="price-line"><strong>{{ $course->priceLabel() }}</strong> · {{ __('site.show.price_note') }}</p>
-            @endif
-            @if ($course->lessons || $course->duration_hours)
-                <p class="note">
-                    {{ collect([
-                        $course->lessons ? __('site.show.lessons', ['count' => $course->lessons]) : null,
-                        $course->duration_hours ? __('site.show.hours', ['hours' => rtrim(rtrim(number_format((float) $course->duration_hours, 1), '0'), '.')]) : null,
-                    ])->filter()->join(' · ') }}
-                </p>
-            @endif
+            <dl class="facts">
+                @if ($course->lessons || $course->duration_hours)
+                    <div>
+                        <dt>{{ __('site.show.duration') }}</dt>
+                        <dd>{{ collect([
+                            $course->lessons ? __('site.show.lessons', ['count' => $course->lessons]) : null,
+                            $course->duration_hours ? __('site.show.hours', ['hours' => rtrim(rtrim(number_format((float) $course->duration_hours, 1), '0'), '.')]) : null,
+                        ])->filter()->join(' · ') }}</dd>
+                    </div>
+                @endif
+                @if ($formats->isNotEmpty())
+                    <div>
+                        <dt>{{ __('site.show.format') }}</dt>
+                        <dd>{{ $formats->map(fn ($format) => $format->tr('name'))->join(' · ') }}</dd>
+                    </div>
+                @endif
+                @if ($course->tr('summary'))
+                    <div>
+                        <dt>{{ __('site.show.for') }}</dt>
+                        <dd>{{ $course->tr('summary') }}</dd>
+                    </div>
+                @endif
+            </dl>
+            <p class="fact-action"><a class="btn green" href="{{ route('contact', ['course' => $course->slug]) }}">{{ __('site.show.enquire_course') }}</a></p>
         </div>
     </section>
 
@@ -56,7 +68,6 @@
                     <div class="card-grid" style="margin-top:14px">
                         @foreach ($related as $item)
                             <a class="card" href="{{ route('courses.show', $item->slug) }}">
-                                @if ($item->priceLabel())<span class="tag">{{ $item->priceLabel() }}</span>@endif
                                 <h3>{{ $item->tr('name') }}</h3>
                                 <p>{{ $item->tr('summary') }}</p>
                                 <span class="more">{{ __('site.courses.details') }}</span>
@@ -68,7 +79,7 @@
             <aside class="panel">
                 <h2>{{ __('site.show.ask') }}</h2>
                 <p>{{ __('site.show.ask_text') }}</p>
-                <p style="margin-top:16px"><a class="btn green" href="{{ route('contact', ['course' => $course->slug]) }}">{{ __('site.show.enrol') }}</a></p>
+                <p style="margin-top:16px"><a class="btn green" href="{{ route('contact', ['course' => $course->slug]) }}">{{ __('site.show.enquire_course') }}</a></p>
                 @if ($course->provider === 'mis')
                     <p class="note">{{ __('site.show.note') }}</p>
                 @endif

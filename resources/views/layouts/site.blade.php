@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="{{ asset('css/site.css') }}?v=20261217-copy2">
+    <link rel="stylesheet" href="{{ asset('css/site.css') }}?v=20261218-flow">
 </head>
 <body>
     @auth
@@ -30,23 +30,21 @@
             <a class="brand" href="{{ route('home') }}">
                 <img src="{{ asset('brand/logo.png') }}" alt="{{ config('mis.institute') }}">
             </a>
-            <input class="nav-toggle" id="nav-toggle" type="checkbox">
-            <label class="nav-burger" for="nav-toggle">{{ __('site.nav.menu') }}</label>
-            <nav class="nav">
+            <button class="nav-burger" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>{{ __('site.nav.menu') }}</button>
+            <nav class="nav" id="site-nav">
                 <a href="{{ route('home') }}" @if(request()->routeIs('home')) aria-current="page" @endif>{{ __('site.nav.home') }}</a>
-                <a href="{{ route('courses.index', ['provider' => 'mis']) }}" @if(request()->routeIs('courses.*') && request('provider') === 'mis') aria-current="page" @endif>{{ __('site.nav.courses') }}</a>
-                <a href="{{ route('courses.index', ['provider' => 'kyc']) }}" @if(request('provider') === 'kyc') aria-current="page" @endif>{{ __('site.nav.kyc') }}</a>
-                <a href="{{ route('courses.index', ['provider' => 'pecb_skills']) }}" @if(request('provider') === 'pecb_skills') aria-current="page" @endif>{{ __('site.nav.skills') }}</a>
+                <a href="{{ route('courses.index') }}" @if(request()->routeIs('courses.*')) aria-current="page" @endif>{{ __('site.nav.courses') }}</a>
                 <a href="{{ route('blog.index') }}" @if(request()->routeIs('blog.*')) aria-current="page" @endif>{{ __('site.nav.blog') }}</a>
                 <a href="{{ route('about') }}" @if(request()->routeIs('about')) aria-current="page" @endif>{{ __('site.nav.about') }}</a>
                 <a href="{{ route('contact') }}" @if(request()->routeIs('contact')) aria-current="page" @endif>{{ __('site.nav.contact') }}</a>
                 @php
                     $params = request()->route()?->parameters() ?? [];
                     $switchName = array_key_exists('locale', $params) ? request()->route()->getName() : 'home';
+                    $switchQuery = request()->getQueryString();
                 @endphp
                 <span class="lang">
                     @foreach (['en' => 'EN', 'my' => 'မြန်မာ'] as $code => $label)
-                        <a href="{{ route($switchName, array_merge($params, ['locale' => $code])) }}" @if(app()->getLocale() === $code) aria-current="true" @endif>{{ $label }}</a>
+                        <a href="{{ route($switchName, array_merge($params, ['locale' => $code])) }}{{ $switchQuery ? '?'.$switchQuery : '' }}" @if(app()->getLocale() === $code) aria-current="true" @endif>{{ $label }}</a>
                     @endforeach
                 </span>
                 <a class="btn small" href="{{ route('contact') }}">{{ __('site.nav.enquire') }}</a>
@@ -89,5 +87,23 @@
             <p>© {{ date('Y') }} {{ config('mis.company') }}</p>
         </div>
     </footer>
+    <script>
+        document.querySelectorAll('[data-nav-toggle]').forEach((button) => {
+            const nav = document.getElementById(button.getAttribute('aria-controls'));
+            if (!nav) return;
+            const setOpen = (open) => {
+                button.setAttribute('aria-expanded', open ? 'true' : 'false');
+                nav.classList.toggle('is-open', open);
+            };
+            button.addEventListener('click', () => setOpen(button.getAttribute('aria-expanded') !== 'true'));
+            document.addEventListener('keydown', (event) => {
+                if (event.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') {
+                    setOpen(false);
+                    button.focus();
+                }
+            });
+        });
+    </script>
+    @stack('scripts')
 </body>
 </html>

@@ -24,10 +24,12 @@
                     <div class="hp" aria-hidden="true">
                         <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
                     </div>
-                    @if ($selectedCourse)
-                        <input type="hidden" name="course_id" value="{{ old('course_id', $selectedCourse->id) }}">
-                        <p class="alert">{{ __('site.contact.about', ['course' => $selectedCourse->tr('name')]) }}</p>
-                    @endif
+                    <input type="hidden" name="course_id" value="{{ $selectedCourse->id ?? '' }}">
+                    <p class="alert" id="course-enquiry" data-template="{{ __('site.contact.about', ['course' => ':course']) }}" @unless($selectedCourse) hidden @endunless>
+                        @if ($selectedCourse)
+                            {{ __('site.contact.about', ['course' => $selectedCourse->tr('name')]) }}
+                        @endif
+                    </p>
 
                     <div class="two">
                         <label>{{ __('site.contact.name') }} *
@@ -47,21 +49,19 @@
                             <input name="job_title" value="{{ old('job_title') }}">
                         </label>
                     </div>
-                    <div class="two">
-                        <label>{{ __('site.contact.phone') }} <span class="optional">({{ __('site.contact.optional') }})</span>
-                            <input name="phone" value="{{ old('phone') }}" autocomplete="tel">
-                        </label>
-                        <label>{{ __('site.contact.birth') }} <span class="optional">({{ __('site.contact.optional') }})</span>
-                            <input name="year_of_birth" value="{{ old('year_of_birth') }}" inputmode="numeric">
-                            @error('year_of_birth')<span class="field-error">{{ $message }}</span>@enderror
-                        </label>
-                    </div>
+                    <label>{{ __('site.contact.phone') }} <span class="optional">({{ __('site.contact.optional') }})</span>
+                        <input name="phone" value="{{ old('phone') }}" autocomplete="tel">
+                    </label>
                     <label>{{ __('site.contact.program') }} *
                         <select name="program_interest" required>
                             <option value="" disabled @selected(old('program_interest', $selectedCourse->name ?? '') === '')>{{ __('site.contact.select_program') }}</option>
                             @foreach ($programs as $program)
-                                <option value="{{ $program }}" @selected(old('program_interest', $selectedCourse->name ?? request('program')) === $program)>
-                                    {{ $labels[$program] ?? ($selectedCourse && $selectedCourse->name === $program ? $selectedCourse->tr('name') : $program) }}
+                                @php
+                                    $isCourse = $selectedCourse && $selectedCourse->name === $program;
+                                    $programLabel = $labels[$program] ?? ($isCourse ? $selectedCourse->tr('name') : $program);
+                                @endphp
+                                <option value="{{ $program }}" data-course-id="{{ $isCourse ? $selectedCourse->id : '' }}" data-course-name="{{ $isCourse ? $selectedCourse->tr('name') : '' }}" @selected(old('program_interest', $selectedCourse->name ?? request('program')) === $program)>
+                                    {{ $programLabel }}
                                 </option>
                             @endforeach
                         </select>
@@ -73,6 +73,7 @@
                             @foreach ($formats as $format)
                                 <option value="{{ $format->name }}" @selected(old('preferred_format') === $format->name)>{{ $format->tr('name') }}</option>
                             @endforeach
+                            <option value="Not sure yet" @selected(old('preferred_format') === 'Not sure yet')>{{ __('site.contact.format_unsure') }}</option>
                         </select>
                         @error('preferred_format')<span class="field-error">{{ $message }}</span>@enderror
                     </label>
@@ -106,3 +107,28 @@
         </div>
     </section>
 @endsection
+
+@push('scripts')
+    <script>
+        const programSelect = document.querySelector('[name="program_interest"]');
+        const courseIdInput = document.querySelector('[name="course_id"]');
+        const courseNotice = document.getElementById('course-enquiry');
+        if (programSelect && courseIdInput && courseNotice) {
+            const template = courseNotice.dataset.template || '';
+            const syncCourse = () => {
+                const option = programSelect.selectedOptions[0];
+                const id = option?.dataset.courseId || '';
+                const name = option?.dataset.courseName || '';
+                courseIdInput.value = id;
+                if (id && name) {
+                    courseNotice.hidden = false;
+                    courseNotice.textContent = template.replace(':course', name);
+                } else {
+                    courseNotice.hidden = true;
+                    courseNotice.textContent = '';
+                }
+            };
+            programSelect.addEventListener('change', syncCourse);
+        }
+    </script>
+@endpush

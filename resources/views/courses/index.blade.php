@@ -14,9 +14,9 @@
         default => __('site.courses.lede'),
     };
     $providerLabels = [
-        'mis' => __('site.courses.iso'),
-        'kyc' => __('site.courses.kyc'),
-        'pecb_skills' => __('site.courses.skills'),
+        'mis' => __('site.courses.group_iso'),
+        'kyc' => __('site.courses.group_kyc'),
+        'pecb_skills' => __('site.courses.group_skills'),
     ];
 @endphp
 
@@ -29,38 +29,54 @@
             <span class="kicker">{{ __('site.courses.kicker') }}</span>
             <h1>{{ $heading }}</h1>
             <p class="lede">{{ $intro }}</p>
-            <div class="filters">
-                <a href="{{ route('courses.index') }}" @class(['active' => $provider === ''])>{{ __('site.courses.all') }}</a>
-                <a href="{{ route('courses.index', ['provider' => 'mis']) }}" @class(['active' => $provider === 'mis'])>{{ __('site.courses.iso') }}</a>
-                <a href="{{ route('courses.index', ['provider' => 'kyc']) }}" @class(['active' => $provider === 'kyc'])>{{ __('site.courses.kyc') }}</a>
-                <a href="{{ route('courses.index', ['provider' => 'pecb_skills']) }}" @class(['active' => $provider === 'pecb_skills'])>{{ __('site.courses.skills') }}</a>
-            </div>
-            <form class="search" method="GET" action="{{ route('courses.index') }}">
-                @if ($provider)<input type="hidden" name="provider" value="{{ $provider }}">@endif
-                <input type="search" name="q" value="{{ $search }}" placeholder="{{ __('site.courses.search') }}" aria-label="{{ __('site.courses.search') }}">
+            <form class="filter-form" id="catalogue-filters" method="GET" action="{{ route('courses.index') }}">
+                <label>
+                    <span>{{ __('site.courses.provider') }}</span>
+                    <select name="provider">
+                        <option value="">{{ __('site.courses.all') }}</option>
+                        <option value="mis" @selected($provider === 'mis')>{{ __('site.courses.group_iso') }}</option>
+                        <option value="kyc" @selected($provider === 'kyc')>{{ __('site.courses.group_kyc') }}</option>
+                        <option value="pecb_skills" @selected($provider === 'pecb_skills')>{{ __('site.courses.group_skills') }}</option>
+                    </select>
+                </label>
+                <label>
+                    <span>{{ __('site.courses.area') }}</span>
+                    <select name="category">
+                        <option value="">{{ __('site.courses.all_areas') }}</option>
+                        @foreach ($filters->groupBy('provider') as $groupProvider => $group)
+                            @if ($provider === '')
+                                <optgroup label="{{ $providerLabels[$groupProvider] ?? $groupProvider }}">
+                            @endif
+                            @foreach ($group as $filter)
+                                <option value="{{ $filter->slug }}" data-provider="{{ $filter->provider }}" @selected($categorySlug === $filter->slug)>{{ $filter->tr('name') }}</option>
+                            @endforeach
+                            @if ($provider === '')
+                                </optgroup>
+                            @endif
+                        @endforeach
+                    </select>
+                </label>
+                <label>
+                    <span>{{ __('site.courses.search') }}</span>
+                    <input type="search" name="q" value="{{ $search }}" placeholder="{{ __('site.courses.search') }}">
+                </label>
                 <button class="btn green" type="submit">{{ __('site.courses.search_button') }}</button>
             </form>
-            @if ($listing && $filters->count() > 1)
-                <form class="area-filter" method="GET" action="{{ route('courses.index') }}">
-                    @if ($provider)<input type="hidden" name="provider" value="{{ $provider }}">@endif
-                    @if ($search)<input type="hidden" name="q" value="{{ $search }}">@endif
-                    <label>
-                        <span>{{ __('site.courses.area') }}</span>
-                        <select name="category" aria-label="{{ __('site.courses.area') }}" onchange="this.form.requestSubmit()">
-                            <option value="">{{ __('site.courses.all_areas') }}</option>
-                            @foreach ($filters as $filter)
-                                <option value="{{ $filter->slug }}" @selected($categorySlug === $filter->slug)>{{ $filter->tr('name') }}</option>
-                            @endforeach
-                        </select>
-                    </label>
-                </form>
-            @endif
         </div>
     </section>
 
     <section class="band">
         <div class="wrap catalog">
+            @php
+                $filtered = $provider !== '' || $categorySlug !== '' || $search !== '';
+            @endphp
             @if ($listing)
+                <div class="result-bar">
+                    <p class="result-count">{{ trans_choice('site.courses.results', $courses->total(), ['count' => $courses->total()]) }}</p>
+                    @if ($filtered)
+                        <a href="{{ route('courses.index') }}">{{ __('site.courses.clear') }}</a>
+                    @endif
+                </div>
                 @if ($activeCategory)
                     <div class="catalog-head">
                         <div>
@@ -75,7 +91,6 @@
                 @if ($courses->isEmpty())
                     <p class="lede">{{ __('site.courses.empty') }} <a href="{{ route('courses.index', array_filter(['provider' => $provider])) }}">{{ __('site.courses.full') }}</a></p>
                 @else
-                    <p class="result-count">{{ __('site.courses.results', ['count' => $courses->total()]) }}</p>
                     <div class="course-list">
                         @foreach ($courses as $course)
                             @include('partials.course-row', ['course' => $course, 'showCategory' => $activeCategory === null])
@@ -84,6 +99,12 @@
                     @include('partials.pagination', ['paginator' => $courses])
                 @endif
             @else
+                @if ($filtered)
+                    <div class="result-bar">
+                        <span></span>
+                        <a href="{{ route('courses.index') }}">{{ __('site.courses.clear') }}</a>
+                    </div>
+                @endif
                 <p class="lede">{{ __('site.courses.choose_area') }}</p>
                 @foreach ($filters->groupBy('provider') as $groupProvider => $group)
                     <section>
@@ -107,3 +128,31 @@
         </div>
     </section>
 @endsection
+
+@push('scripts')
+    <script>
+        const catalogueFilters = document.getElementById('catalogue-filters');
+        if (catalogueFilters) {
+            const provider = catalogueFilters.querySelector('[name="provider"]');
+            const category = catalogueFilters.querySelector('[name="category"]');
+            catalogueFilters.addEventListener('submit', () => {
+                [provider, category, catalogueFilters.querySelector('[name="q"]')].forEach((field) => {
+                    if (field && field.value === '') {
+                        field.disabled = true;
+                    }
+                });
+            });
+            provider.addEventListener('change', () => {
+                category.value = '';
+                catalogueFilters.requestSubmit();
+            });
+            category.addEventListener('change', () => {
+                const selected = category.selectedOptions[0];
+                if (selected && selected.dataset.provider && provider.value === '') {
+                    provider.value = selected.dataset.provider;
+                }
+                catalogueFilters.requestSubmit();
+            });
+        }
+    </script>
+@endpush

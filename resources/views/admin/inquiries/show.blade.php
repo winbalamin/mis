@@ -5,7 +5,10 @@
 @section('content')
     <section class="page-hero">
         <div class="wrap">
-            <p class="breadcrumb"><a href="{{ route('admin.dashboard') }}">Enquiries</a> / {{ $inquiry->full_name }}</p>
+            @php
+                $returnQuery = array_filter(request()->only(['status', 'q', 'page']), fn ($value) => $value !== null && $value !== '');
+            @endphp
+            <p class="breadcrumb"><a href="{{ route('admin.dashboard', $returnQuery) }}">Enquiries</a> / {{ $inquiry->full_name }}</p>
             <h1>{{ $inquiry->full_name }}</h1>
             <p class="lede">Received {{ $inquiry->created_at->format('d M Y H:i') }}</p>
             @if (session('status'))
@@ -36,6 +39,11 @@
                 <form class="form" method="POST" action="{{ route('admin.inquiries.update', $inquiry) }}" style="margin-top:14px">
                     @csrf
                     @method('PATCH')
+                    @foreach (['status' => 'return_status', 'q' => 'return_q', 'page' => 'return_page'] as $queryKey => $field)
+                        @if (request()->filled($queryKey))
+                            <input type="hidden" name="{{ $field }}" value="{{ request($queryKey) }}">
+                        @endif
+                    @endforeach
                     <label>Update status
                         <select name="status">
                             @foreach (\App\Models\Inquiry::STATUSES as $status)

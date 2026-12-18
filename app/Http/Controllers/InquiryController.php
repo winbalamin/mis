@@ -22,6 +22,10 @@ class InquiryController extends Controller
         }
 
         $programs = config('mis.enquiry_programs');
+        if ($selectedCourse && old('program_interest') && old('program_interest') !== $selectedCourse->name) {
+            $selectedCourse = null;
+        }
+
         if ($selectedCourse && ! in_array($selectedCourse->name, $programs, true)) {
             array_splice($programs, count($programs) - 1, 0, [$selectedCourse->name]);
         }
@@ -41,31 +45,35 @@ class InquiryController extends Controller
 
         $formats = TrainingFormat::query()->pluck('name')->all();
         $programs = config('mis.enquiry_programs');
-        $course = null;
+        $course = $request->filled('course_id')
+            ? Course::query()->find($request->input('course_id'))
+            : null;
 
-        if ($request->filled('course_id')) {
-            $course = Course::query()->find($request->input('course_id'));
-            if ($course && ! in_array($course->name, $programs, true)) {
-                $programs[] = $course->name;
-            }
+        if ($course && $request->input('program_interest') !== $course->name) {
+            $course = null;
         }
+
+        if ($course && ! in_array($course->name, $programs, true)) {
+            $programs[] = $course->name;
+        }
+
+        $request->merge(['course_id' => $course?->id]);
 
         $validated = $request->validate([
             'full_name' => ['required', 'string', 'max:120'],
             'organization' => ['nullable', 'string', 'max:160'],
             'job_title' => ['nullable', 'string', 'max:160'],
             'email' => ['required', 'email', 'max:160'],
-            'year_of_birth' => ['nullable', 'integer', 'min:1940', 'max:'.now()->year],
             'phone' => ['nullable', 'string', 'max:40'],
             'course_id' => ['nullable', 'integer', 'exists:courses,id'],
             'program_interest' => ['required', 'string', Rule::in($programs)],
-            'preferred_format' => ['required', 'string', Rule::in($formats)],
+            'preferred_format' => ['required', 'string', Rule::in([...$formats, 'Not sure yet'])],
             'message' => ['required', 'string', 'min:10', 'max:5000'],
         ]);
 
         Inquiry::query()->create([
             ...$validated,
-            'course_id' => $course?->id ?? ($validated['course_id'] ?? null),
+            'course_id' => $course?->id,
             'status' => 'new',
             'locale' => app()->getLocale(),
         ]);
